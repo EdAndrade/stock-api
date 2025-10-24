@@ -59,6 +59,7 @@ logs/
 secrets.json
 appsettings.*.Local.json
 appsettings.*.Secrets.json
+appsettings.Development.json
 .env
 .env.*.local
 

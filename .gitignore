@@ -1,0 +1,89 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+**/bin/
+**/obj/
+Debug/
+Release/
+[Tt]est[Rr]esults/
+*.user
+*.suo
+*.userprefs
+*.DotSettings.user
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# NuGet
+packages/
+*.nupkg
+.project.assets.json
+project.lock.json
+.nuget/
+.nuget/packages/
+
+# dotnet tools
+.toolstargets
+.dotnet/tools/
+
+# Build outputs
+*.dll
+*.exe
+*.app
+*.cache
+*.log
+*.pdb
+
+# sqlite / local DBs
+*.db
+*.db-journal
+
+# EF Core migrations snapshot (if you keep snapshots locally consider removing)
+# Migrations/ -- (usually keep migrations under source control)
+
+# Test / coverage
+coverage/
+*.coverage
+*.coveragexml
+*.opencover.xml
+
+# Logs
+logs/
+*.log
+
+# User secrets and environment
+secrets.json
+appsettings.*.Local.json
+appsettings.*.Secrets.json
+.env
+.env.*.local
+
+# Node / front-end (if present)
+node_modules/
+npm-debug.log*
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# JetBrains / other IDE caches
+*.iml
+out/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Generated files
+GeneratedFiles/
+
+# Ignore publish output
+publish/
+PublishOutput/
